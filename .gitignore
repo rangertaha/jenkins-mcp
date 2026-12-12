@@ -43,3 +43,8 @@ go.work.sum
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# Local notes
+plans/
+PLAN.md
+*.plan.md
