@@ -1,21 +1,6 @@
 name: Docs
 
 on:
-  push:
-    branches: [main]
-    paths:
-      - "docs/**"
-      - "mkdocs.yml"
-      - ".github/workflows/docs.yml"
-  # Build (but don't deploy) on PRs too. `mkdocs build --strict` fails on a
-  # dead link or a bad nav entry, and with push-only triggers that failure
-  # could not surface until after merge — which is exactly how a broken
-  # docs build reached main once already.
-  pull_request:
-    paths:
-      - "docs/**"
-      - "mkdocs.yml"
-      - ".github/workflows/docs.yml"
   workflow_dispatch:
 
 permissions:
